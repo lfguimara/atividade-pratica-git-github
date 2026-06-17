@@ -57,6 +57,10 @@ button:hover {
     font-weight: bold;
 }
 
+.erro{
+    border: 2px solid red;
+}
+
 /* DESENVOLVEDOR A: ADICIONE O ESTILO DE FOCO DO EMAIL ABAIXO */
 
 
